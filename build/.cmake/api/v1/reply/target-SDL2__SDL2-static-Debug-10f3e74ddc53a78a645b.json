@@ -1,0 +1,132 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "C:/libs/SDL2/lib/libSDL2.a"
+		}
+	],
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"find_package",
+			"set_target_properties"
+		],
+		"files" : 
+		[
+			"C:/libs/SDL2/lib/cmake/SDL2/sdl2-config.cmake",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 10,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 161,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 162,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "SDL2::SDL2-static::@6890427a1f51a3e7e1df",
+	"imported" : true,
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 4,
+			"fragment" : "-mwindows"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "m"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "dinput8"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "dxguid"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "dxerr8"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "user32"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "gdi32"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "winmm"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "imm32"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "ole32"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "oleaut32"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "shell32"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "setupapi"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "version"
+		},
+		{
+			"backtrace" : 4,
+			"fragment" : "uuid"
+		}
+	],
+	"local" : true,
+	"name" : "SDL2::SDL2-static",
+	"nameOnDisk" : "libSDL2.a",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "STATIC_LIBRARY"
+}

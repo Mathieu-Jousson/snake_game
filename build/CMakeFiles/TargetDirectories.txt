@@ -1,0 +1,3 @@
+D:/Documents/MINES/1A/Info/Cpp/Projects/SnakeProject/build/CMakeFiles/SnakeProject.dir
+D:/Documents/MINES/1A/Info/Cpp/Projects/SnakeProject/build/CMakeFiles/edit_cache.dir
+D:/Documents/MINES/1A/Info/Cpp/Projects/SnakeProject/build/CMakeFiles/rebuild_cache.dir
